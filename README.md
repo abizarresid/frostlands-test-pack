@@ -1,0 +1,56 @@
+# Frostlands test pack
+
+Everything you need to join Si's Frostlands **test server**: Minecraft Java **26.3** on **Fabric loader 0.19.5**, with
+the same 38 mods Si plays with (the Hearth Adventure pack). The server address is **not** in this repo; Si sends it to you
+directly. You also have to be on the server's whitelist: send Si your Minecraft username.
+
+## For friends (the short version)
+
+1. Install the Fabric loader for Minecraft 26.3 (Fabric installer from https://fabricmc.net/use/installer/ → Client →
+   Minecraft 26.3, loader 0.19.5). It adds a "fabric-loader-0.19.5-26.3" profile to the Minecraft Launcher.
+2. In the Minecraft Launcher, edit that profile and give it its own **game directory** (for example a folder called
+   `frostlands`), so these mods stay apart from your other worlds.
+3. Put the 38 mods in that folder's `mods` subfolder: run `python3 install_mods.py "<that folder>/mods"`. It downloads
+   each mod from Modrinth (or this repo's release) and checks every file.
+4. Optional, for the look Si plays with: the Hearth shader from
+   https://github.com/abizarresid/Frostlands-Minecraft/releases (Hearth.zip into `shaderpacks`, then pick it in
+   Options → Video Settings → Shader Packs; Iris is already in the mod list).
+5. Launch the profile, Multiplayer → Add Server → the address Si gave you.
+
+## For AI agents (exact steps)
+
+You are setting up a Minecraft Java client so its user can join a Fabric 26.3 server. Do this:
+
+1. **Check Minecraft:** the official Minecraft Launcher must be installed and signed in (the user does the sign-in;
+   never handle their password). Minecraft 26.3 needs Java 25+; the launcher's bundled runtime provides it.
+2. **Fabric loader 0.19.5 for 26.3:** download the Fabric installer from https://fabricmc.net/use/installer/ (ask the
+   user before downloading), then run it in client mode, for example
+   `java -jar fabric-installer.jar client -mcversion 26.3 -loader 0.19.5 -dir "<.minecraft folder>"`.
+   This creates the launcher profile `fabric-loader-0.19.5-26.3`.
+3. **A separate game directory:** create a folder (e.g. `<.minecraft>/profiles/frostlands`). Set the profile's
+   `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
+   editor. Back up `launcher_profiles.json` first.
+4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 36 mods come from
+   Modrinth's CDN, 2 from this repo's v1 release (`hearth-christmas-1.0.0.jar`, Si's own mod, which the server needs
+   on the client; `ships-n-waves-0.1.0.jar`, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
+   if any reports MISMATCH, stop and tell the user. **All 38 are needed**: the server adds its own blocks and items,
+   and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
+5. **Memory:** the pack wants at least 4 GB. In the launcher profile's JVM arguments, set `-Xmx4G` (or 6G if the
+   computer has 16 GB or more).
+6. **Optional shader:** Hearth.zip from https://github.com/abizarresid/Frostlands-Minecraft/releases into
+   `<gameDir>/shaderpacks`.
+7. **Join:** the user launches the `fabric-loader-0.19.5-26.3` profile; Multiplayer → Add Server → the address Si
+   gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
+
+**If it goes wrong**
+
+- **"You are not white-listed":** Si has to add the exact username.
+- **"Mismatched mod" or registry errors:** re-run `install_mods.py`; the `hearth-christmas` jar must be the one from
+  this release.
+- **Can't connect:** the server only runs while Si's computer is on and hosting. Ask Si.
+
+## What's in here
+
+- `mods.json`: every mod's file name, SHA-1 and download URL.
+- `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v1`: `hearth-christmas-1.0.0.jar` (Si's mod) and `ships-n-waves-0.1.0.jar` (MIT, © fluidhypr).
