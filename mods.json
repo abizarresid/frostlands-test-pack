@@ -118,9 +118,9 @@
   },
   {
    "file": "hearth-christmas-1.0.0.jar",
-   "sha1": "a08edb289987b07f582d7a501f279f045f5394c6",
-   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v4/hearth-christmas-1.0.0.jar",
-   "source": "this repo (release v4)"
+   "sha1": "0461012a6e966f596f7b999a7b3b8ae09eed733f",
+   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v5/hearth-christmas-1.0.0.jar",
+   "source": "this repo (release v5)"
   },
   {
    "file": "immersive-hotbar-1.3.0-26.3.jar",
@@ -191,8 +191,8 @@
   {
    "file": "ships-n-waves-0.1.0.jar",
    "sha1": "15e68b996ad18119b83db5d79424dc9716bba2fe",
-   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v4/ships-n-waves-0.1.0.jar",
-   "source": "this repo (release v4)"
+   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v5/ships-n-waves-0.1.0.jar",
+   "source": "this repo (release v5)"
   },
   {
    "file": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
