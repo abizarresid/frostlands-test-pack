@@ -31,7 +31,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
 4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 36 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v12, Si's own mod, which the server needs
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v13, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
    if any reports MISMATCH, stop and tell the user. **All 38 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v12).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v13).
 
 **If it goes wrong**
 
@@ -56,6 +56,7 @@ replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar
 
 - `mods.json`: every mod's file name, SHA-1 and download URL.
 - `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v13` (2026-12-08: armour chestplates and the Christmas sweater now have elbow-length sleeves like vanilla diamond; Fair Harbour is a safe town where hostile mobs (including drowned from the sea) no longer spawn inside its walls; plus everything in v12)
 - Release `v12` (2026-12-07: the Frost Serpent hits ships like an iceberg: ships tilt, slide, lose railings and sink in stages, and its animation no longer lags; cannons matter more: crew loading, an aim guide, new chain shot and frostbreaker shells, bonus damage when cannons and harpoons work together, and a bounty; armour pieces no longer show through each other; the Skin Walker watches from plain sight 25-35 blocks away, moves naturally and is one creature per run; plus everything in v11)
 - Release `v11` (2026-12-07: Krampoon varieties, from weak to terrifying: Kramplings in packs, Coal-slingers that throw soot, Sack Brutes that grab and carry you off, Chainwraiths that fade in and out in storms, and the rare Krampus Warlord (new drops: Wraith Shackle, Warlord's Toll); the Frost Serpent reworked: swims and surfaces like a real sea creature, three phases, telegraphed attacks including frost breath and a rowboat squeeze, takes more damage above water, fair harpoon and cannon rules; the Skin Walker; Santa-suit Yuleforged armour and restyled tier gear; gear tooltips with real numbers; sanctum puzzles keep their progress across restarts; boss bars no longer linger; skins fixed; per-sanctum element unlocks; plus everything in v9)
 - Release `v9` (2026-12-04: the last four sanctums, each with its own boss: the Earth Sanctum (the Rootvault, the Mossbound Colossus), the Water Sanctum (the Tidehold, the Tide Sovereign), the Wind Sanctum (the Galespire, the Tempest Roc) and the Ice Sanctum (the Frostcrown, the Ice Dragon), unlocked in order; weapon and bow balance fixes and no more friendly fire; plus everything in v8)
