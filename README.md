@@ -31,7 +31,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
 4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 36 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14, Si's own mod, which the server needs
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.1, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
    if any reports MISMATCH, stop and tell the user. **All 38 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.1).
 
 **If it goes wrong**
 
@@ -56,6 +56,7 @@ replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar
 
 - `mods.json`: every mod's file name, SHA-1 and download URL.
 - `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v14.1` (2026-12-10: storms at sea: in a thunderstorm's giant swells ships heave up and down and roll and pitch harder, the deck slides you downhill when she tilts (sneak to brace), she slams into troughs, and green water sweeps across the deck and shoves you; calm weather is unchanged and nothing does damage; the Skin Walker, when you're alone, fakes your friend logging in and saying hi; plus everything in v14)
 - Release `v14` (2026-12-10: the ferry sails into each harbour, ties up at the quay and lays a gangway, so you walk ashore and walk aboard instead of being teleported; the Ice Dragon fight reworked: it switches between players, leaves openings after its breath and dives, its hide cracks as it weakens, every hit shows and it shatters when it dies; the Skin Walker acts like the friend it copies and attacks after the reveal; shark bites get through netherite; creepers no longer break blocks; plus everything in v13)
 - Release `v13` (2026-12-08: armour chestplates and the Christmas sweater now have elbow-length sleeves like vanilla diamond; Fair Harbour is a safe town where hostile mobs (including drowned from the sea) no longer spawn inside its walls; plus everything in v12)
 - Release `v12` (2026-12-07: the Frost Serpent hits ships like an iceberg: ships tilt, slide, lose railings and sink in stages, and its animation no longer lags; cannons matter more: crew loading, an aim guide, new chain shot and frostbreaker shells, bonus damage when cannons and harpoons work together, and a bounty; armour pieces no longer show through each other; the Skin Walker watches from plain sight 25-35 blocks away, moves naturally and is one creature per run; plus everything in v11)
