@@ -30,10 +30,10 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
 3. **A separate game directory:** create a folder (e.g. `<.minecraft>/profiles/frostlands`). Set the profile's
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
-4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 36 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.5, Si's own mod, which the server needs
+4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 38 mods come from
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.6, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
-   if any reports MISMATCH, stop and tell the user. **All 38 are needed**: the server adds its own blocks and items,
+   if any reports MISMATCH, stop and tell the user. **All 40 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
 5. **Memory:** the pack wants at least 4 GB. In the launcher profile's JVM arguments, set `-Xmx4G` (or 6G if the
    computer has 16 GB or more).
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.5).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.6).
 
 **If it goes wrong**
 
@@ -56,6 +56,7 @@ replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar
 
 - `mods.json`: every mod's file name, SHA-1 and download URL.
 - `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v14.6` (2026-12-11: client side only, the server is unchanged: Zoomify for zooming (hold C by default; scroll to zoom further) with Fabric Language Kotlin, which it needs; the third-person camera stands further back when you take a ship's wheel or drive a boat.)
 - Release `v14.5` (2026-12-11: village life: bounty boards, innkeepers with beds, rumours and cargo jobs, village jobs and shops, smuggler fences, map pins for every village; snow bandits on overland cargo runs; ship crew jobs (bilge pump, sail winch and halyard, helm, galley stove, crow's nest, leaks and rails to mend) that pay coins and XP; whales; climb back aboard from the water or throw a lead; ships list when people crowd one rail; real screens for the Shipwright, shipping desk and crates; roads in new land get stairs on every step; storm swells capped at 18 blocks; no more water effect in undersea air pockets. Use the Hearth shader v1.8.2: light pillars and ground snow removed.)
 - Release `v14.4` (2026-12-11: ships and the storm sea: no more sea drawn inside a ship's hull, ships climb each wave bow-up and pitch down the back instead of ploughing in, you swim where the drawn waves are (no swimming in air in a trough), peaked crests back on, storm surf runs a few blocks up beaches and throws spray at cliffs (needs the Hearth shader v1.8.1). Village safety: in or near every village, harbour, dock and home island the only hostile mob is the pillager; raids bring no witches.)
 - Release `v14.3` (2026-12-11: storm seas: in a thunderstorm the sea runs in two crossing wave trains with steeper, peaked crests (peaks need the Hearth shader v1.8), spray tears off the crests and past your face, rain instead of snow at sea, distant lightning around ships, wind, sea roar and hull creaks; calm weather unchanged; plus everything in v14.2)

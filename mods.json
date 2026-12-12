@@ -118,9 +118,9 @@
   },
   {
    "file": "hearth-christmas-1.0.0.jar",
-   "sha1": "087cc4656cf8fe5a3451dbb913581c9b35ee4894",
-   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v14.5/hearth-christmas-1.0.0.jar",
-   "source": "this repo (release v14.5)"
+   "sha1": "484e94836a7860002a3e4e6c22230a7fc1b4bea9",
+   "url": "https://github.com/abizarresid/frostlands-test-pack/releases/download/v14.6/hearth-christmas-1.0.0.jar",
+   "source": "this repo (release v14.6)"
   },
   {
    "file": "immersive-hotbar-1.3.0-26.3.jar",
@@ -228,6 +228,18 @@
    "file": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
    "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
+   "source": "modrinth"
+  },
+  {
+   "file": "zoomify-2.17.2+mc26.3-universal.jar",
+   "sha1": "e32d4b48c0e07cc38056594836834f5cafd5cbc9",
+   "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
+   "source": "modrinth"
+  },
+  {
+   "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
    "source": "modrinth"
   }
  ]
