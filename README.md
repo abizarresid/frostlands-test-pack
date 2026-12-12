@@ -31,7 +31,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
 4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 36 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.3, Si's own mod, which the server needs
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.4, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
    if any reports MISMATCH, stop and tell the user. **All 38 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.3).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.4).
 
 **If it goes wrong**
 
@@ -56,6 +56,7 @@ replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar
 
 - `mods.json`: every mod's file name, SHA-1 and download URL.
 - `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v14.4` (2026-12-11: ships and the storm sea: no more sea drawn inside a ship's hull, ships climb each wave bow-up and pitch down the back instead of ploughing in, you swim where the drawn waves are (no swimming in air in a trough), peaked crests back on, storm surf runs a few blocks up beaches and throws spray at cliffs (needs the Hearth shader v1.8.1). Village safety: in or near every village, harbour, dock and home island the only hostile mob is the pillager; raids bring no witches.)
 - Release `v14.3` (2026-12-11: storm seas: in a thunderstorm the sea runs in two crossing wave trains with steeper, peaked crests (peaks need the Hearth shader v1.8), spray tears off the crests and past your face, rain instead of snow at sea, distant lightning around ships, wind, sea roar and hull creaks; calm weather unchanged; plus everything in v14.2)
 - Release `v14.2` (2026-12-10: smugglers come alive: the Black Gull hunts ferries on the long crossings (beat off her boarders for coins and a Smuggler's Chart), the six smugglers' caves have guards inside and a locked storeroom prize, pirate bounties on the bounty boards count toward the sanctum gates, fences sell Smuggler's Charts and drop rumours; the Skin Walker no longer vanishes when it transforms in daylight; knockback, dashes and grabs now actually move the player on their own screen; plus everything in v14.1)
 - Release `v14.1` (2026-12-10: storms at sea: in a thunderstorm's giant swells ships heave up and down and roll and pitch harder, the deck slides you downhill when she tilts (sneak to brace), she slams into troughs, and green water sweeps across the deck and shoves you; calm weather is unchanged and nothing does damage; the Skin Walker, when you're alone, fakes your friend logging in and saying hi; plus everything in v14)
