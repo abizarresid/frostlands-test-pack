@@ -31,7 +31,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
 4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 38 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.7, Si's own mod, which the server needs
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v14.8, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
    if any reports MISMATCH, stop and tell the user. **All 40 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.7).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v14.8).
 
 **If it goes wrong**
 
@@ -56,6 +56,7 @@ replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar
 
 - `mods.json`: every mod's file name, SHA-1 and download URL.
 - `install_mods.py`: downloads and verifies them (Python 3, standard library only).
+- Release `v14.8` (2026-12-13: proper screens for villagers, shops, bounties and the fence, and a Journal on J; real numbers on gear tooltips (switch in the Journal); home-island creatures: tame a salamander or an otter, and raids by cinder imps or brine crawlers that go for a chest (catch the thief to get it back); snow bandits that ambush anywhere on the roads by day, warn you first, surrender, and camp under smoke you can see from far off; travellers, pedlars and bridge tolls on the roads; the Skin Walker talks like your friends; more headroom on the Water island's station stairs. Nothing breaks blocks.)
 - Release `v14.7` (2026-12-12: home-island visitors: while you're on your own island, about once an hour something turns up: a trader's ship ties up at your dock for 10 minutes selling other islands' goods for Jingle Coins, a pod of whales off the coast, a falling star at night with loot where it lands, or a message in a bottle on the beach pointing to a cache. Nothing ever breaks blocks. Includes v14.6's zoom and steering camera.)
 - Release `v14.6` (2026-12-11: client side only, the server is unchanged: Zoomify for zooming (hold C by default; scroll to zoom further) with Fabric Language Kotlin, which it needs; the third-person camera stands further back when you take a ship's wheel or drive a boat.)
 - Release `v14.5` (2026-12-11: village life: bounty boards, innkeepers with beds, rumours and cargo jobs, village jobs and shops, smuggler fences, map pins for every village; snow bandits on overland cargo runs; ship crew jobs (bilge pump, sail winch and halyard, helm, galley stove, crow's nest, leaks and rails to mend) that pay coins and XP; whales; climb back aboard from the water or throw a lead; ships list when people crowd one rail; real screens for the Shipwright, shipping desk and crates; roads in new land get stairs on every step; storm swells capped at 18 blocks; no more water effect in undersea air pockets. Use the Hearth shader v1.8.2: light pillars and ground snow removed.)
