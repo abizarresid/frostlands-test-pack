@@ -31,7 +31,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    `gameDir` to it in `launcher_profiles.json`, or tell the user to set "Game directory" in the launcher's profile
    editor. Back up `launcher_profiles.json` first.
 4. **Mods:** run `python3 install_mods.py "<gameDir>/mods"` from this repo. It reads `mods.json`: 38 mods come from
-   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v15.8, Si's own mod, which the server needs
+   Modrinth's CDN, 2 from this repo's releases (`hearth-christmas-1.0.0.jar` from v15.9, Si's own mod, which the server needs
    on the client; `ships-n-waves-0.1.0.jar` from v8, MIT licensed, by fluidhypr). Every file is checked against its SHA-1;
    if any reports MISMATCH, stop and tell the user. **All 40 are needed**: the server adds its own blocks and items,
    and a missing or different `hearth-christmas` jar will get you disconnected with a registry error.
@@ -43,7 +43,7 @@ You are setting up a Minecraft Java client so its user can join a Fabric 26.3 se
    gave them (it is a playit.gg address such as `something.tun.ply.gg`, no port needed).
 
 **Updating:** when Si says the mod changed, pull this repo and re-run `install_mods.py` with the same folder. It
-replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v15.8).
+replaces only the files whose SHA-1 changed (latest: `hearth-christmas-1.0.0.jar` from release v15.9).
 
 **If it goes wrong**
 
